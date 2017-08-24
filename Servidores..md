@@ -31,6 +31,8 @@ Los servidores se conectan a la red mediante una interfaz que puede ser una red 
 3. Placas del sistema: Son responsables de interconectar todos los dispositivos interiores, pero también puede contar con varias placas , integran puertos de comunicaciones(com,usb, LPT, RJ45, enlaces ópticos). 
 4. Disco duro: Dispositivo de almacenamiento magnético en el se almacenan la mayor cantidad de información. 
 
+## Mapa conceptual
+![](https://github.com/Juligomendoza/Equipo-1-Administracion-de-Servidores/blob/master/Mapa-Conceptual-Servidores.jpeg)
  
 
 
