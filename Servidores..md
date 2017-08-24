@@ -1,4 +1,9 @@
 Welcome to the Equipo-1-Administracion-de-Servidores wiki!
+(Nayeli Meza,
+Edgar Roa,
+Noè Cervantes,
+Cecilia Tellez,
+Julissa Gomez)
 
  # ¿Que es un Servidor? 
 ***
