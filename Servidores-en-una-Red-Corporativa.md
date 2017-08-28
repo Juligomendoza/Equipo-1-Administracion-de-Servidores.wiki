@@ -1,6 +1,6 @@
 #  ¿Que son los servidores?
 
-Los servidores son equipos informáticos que brindan un servicio en la red.Dan información a otros servidores y a los usuarios.
+Los servidores son equipos informáticos que brindan un servicio en la red.Dan información a otros servidores y a los usuarios. Pueden ser de tipo "Tower" y "Blade"
 Son equipos de mayores prestaciones y dimensiones que una PC de escritorio.
 
 ## Tipos de Cloud Computing.
@@ -22,4 +22,12 @@ Existen tres tipos de computación en la nube:
 * Placas y Micro: En donde se ubica la memoria RAM, la CPU y las placas de expansión,asi como tambien los 
                  disparadores,cables y conectores.
 
+![](https://github.com/Juligomendoza/Equipo-1-Administracion-de-Servidores/blob/master/Placas.jpg)
 
+## Tipos de Servidores.
+
+* De impresión:Tienen conectadas varias impresoras de red y administran las colas de impresión según la petición de sus 
+               clientes.
+* De web:Se encargan de almacenar sitios en la Intranet.Pueden publicar cualquier aplicación web,brindan la seguridad correspondiente y la administran por completo.
+* De base de datos: Estos servidores tienen la posibilidad de manejar grandes cantidades de datos y generar información.Generalmente se conectan a un storage.
+* De correo electrónico: Son capaces de administrar todos los correos de la empresa en un solo lugar.Tambien trabajan con un storage,debido a la gran cantidad de datos que manejan.
