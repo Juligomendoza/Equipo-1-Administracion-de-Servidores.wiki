@@ -9,5 +9,17 @@ Existen tres tipos de computación en la nube:
 * laaS: En el cual la empresa da servidores y equipa miento de red al cliente.
 * PaaS: En este la empresa brinda una plataforma completa de software y hardware para una aplicación en ##particular.
 
-## Componentes de un Servidor
+## Componentes de un Servidor.
+* Refrigeración:Siendo un sistema muy importante ,ya que si deja de funcionar, el servidor se vera totalmente afectado.
+![](https://github.com/Juligomendoza/Equipo-1-Administracion-de-Servidores/blob/master/Refrigeraci%C3%B3n.jpg)
+* HDs: O mejor conocido como RAID, es el espacio reservado para los discos duros.Estos pueden extraerse del servidor aun 
+       si este se encuentra encendido y sin que haya una perdida de datos.
+
+![](https://github.com/Juligomendoza/Equipo-1-Administracion-de-Servidores/blob/master/HDS.jpg)
+* Fuentes:Es donde se ubican las fuentes de energía que alimentan al servidor.
+
+![](https://github.com/Juligomendoza/Equipo-1-Administracion-de-Servidores/blob/master/fuentes.JPG)
+* Placas y Micro: En donde se ubica la memoria RAM, la CPU y las placas de expansión,asi como tambien los 
+                 disparadores,cables y conectores.
+
 
