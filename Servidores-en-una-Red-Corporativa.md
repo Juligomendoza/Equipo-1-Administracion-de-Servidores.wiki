@@ -11,6 +11,7 @@ Existen tres tipos de computación en la nube:
 
 ## Componentes de un Servidor.
 * Refrigeración:Siendo un sistema muy importante ,ya que si deja de funcionar, el servidor se vera totalmente afectado.
+
 ![](https://github.com/Juligomendoza/Equipo-1-Administracion-de-Servidores/blob/master/Refrigeraci%C3%B3n.jpg)
 * HDs: O mejor conocido como RAID, es el espacio reservado para los discos duros.Estos pueden extraerse del servidor aun 
        si este se encuentra encendido y sin que haya una perdida de datos.
