@@ -31,3 +31,5 @@ Existen tres tipos de computación en la nube:
 * De web:Se encargan de almacenar sitios en la Intranet.Pueden publicar cualquier aplicación web,brindan la seguridad correspondiente y la administran por completo.
 * De base de datos: Estos servidores tienen la posibilidad de manejar grandes cantidades de datos y generar información.Generalmente se conectan a un storage.
 * De correo electrónico: Son capaces de administrar todos los correos de la empresa en un solo lugar.Tambien trabajan con un storage,debido a la gran cantidad de datos que manejan.
+
+## Mapa Conceptual
